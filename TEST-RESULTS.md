@@ -17,3 +17,8 @@ Tested locally only with Node.js 24.24.0, Next.js 16.5.3 and Chromium.
 - Actual production server Chromium smoke passed (1440px desktop and 390px mobile). Tested keyboard chapters, museum search, failure archive, local documentary/questions, decision replay choice and provider-disabled coaching fallback, valid/invalid replay API calls, local save/reload/download/clear, PNG export, and setup viewport bounds. No desktop JS errors.
 - External Gemini was disabled; no credentials or real provider calls, external AI claim or successful hosted deployment. API schema is documented; live result remains subject to explicit owner approval and provider eligibility.
 - Publication, owner authorship/reflection review, public rate limiting and license approval remain outside this artifact.
+
+## Replay coaching quality revision
+- 11/11 Node tests passed, including a mock-provider route suite covering consent, source approval, successful new structured coaching, normalized echo, malformed JSON, upstream 429 and per-process quota.
+- TypeScript and optimized Next.js build passed. Actual Chromium desktop and mobile walkthrough passed, with the new failure/pass criteria and provider-disabled fallback route tested.
+- No real API key or live provider request used in this verification. Live model output review remains a separate step.

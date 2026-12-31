@@ -50,9 +50,13 @@ with sync_playwright() as p:
     replay.get_by_role("checkbox").check()
     replay.get_by_role("button",name="Get Gemini practice feedback").click()
     replay.get_by_text("LOCAL · DETERMINISTIC FEEDBACK",exact=True).wait_for(state="visible")
+    assert replay.get_by_role("heading",name="Expected failure before the fix").is_visible()
+    assert replay.get_by_role("heading",name="Expected pass after the fix").is_visible()
     api=page.request.post(base_url+"/api/replay",data={"id":"cloudops","choice":"contract","consent":True})
     assert api.ok and api.json()["mode"]=="local"
     assert api.json()["citations"]==["cloudops"]
+    assert api.json()["fallbackReason"]=="disabled"
+    assert api.json()["failCriteria"] and api.json()["passCriteria"]
     assert page.request.post(base_url+"/api/replay",data={"id":"cloudops","choice":"private text"}).status==400
     letter = page.get_by_role("textbox", name="Dear future me,")
     letter.fill("Smoke test letter")
@@ -87,6 +91,7 @@ with sync_playwright() as p:
     assert mobile.get_by_role("heading",name="The setbacks that teach").is_visible()
     mobile.locator("#replay").get_by_role("button",name="Check the validator",exact=False).click()
     assert mobile.locator("#replay").get_by_text("A contract test checks",exact=False).is_visible()
+    assert mobile.locator("#replay").get_by_role("heading",name="Expected pass after the fix").is_visible()
     if screenshots:
         mobile.evaluate("window.scrollTo(0,0)")
         mobile.screenshot(path=str(screenshots / "rewind-mobile.png"),full_page=True)

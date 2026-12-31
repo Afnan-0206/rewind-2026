@@ -19,3 +19,4 @@ Keep a dated decision log recording personal changes, AI assistance, evidence, t
 - Owner review, meaningful contribution, and honest disclosure remain prerequisites to publication; no claim that the entrant authored the AI-generated implementation alone.
 
 - Release update: AI assistant added two hypothetical, source-linked engineering decision replays, deterministic feedback and optional consent-gated Gemini practice coaching. The owner explicitly requested improving the AI feature and a public release workflow; actual personal contribution, license choice, publication approval and live verification remain separate.
+- Coaching quality revision: AI assistant removed baseline text from provider payload, authored fictional fixture seeds, validated novelty and bounded before/after criteria, and added mocked route regression coverage; live output quality requires independently reviewed testing. No personal historical event is invented.
