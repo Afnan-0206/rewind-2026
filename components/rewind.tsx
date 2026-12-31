@@ -27,23 +27,21 @@ function downloadCard() {
   canvas.height = 1350;
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
-  ctx.fillStyle = "#10130e";
-  ctx.fillRect(0,0,1080,1350);
-  const gradient = ctx.createRadialGradient(850,200,40,800,350,950);
-  gradient.addColorStop(0, "#4d6233"); gradient.addColorStop(1,"#10130e");
-  ctx.fillStyle = gradient; ctx.fillRect(0,0,1080,1350);
-  ctx.strokeStyle = "#81946c"; ctx.lineWidth = 2;
-  ctx.strokeRect(65,65,950,1220);
-  ctx.fillStyle = "#d0ec9a"; ctx.font = "24px monospace";
-  ctx.fillText("REWIND  /  2026",105,135);
-  ctx.fillStyle = "#f4f5eb"; ctx.font = "bold 125px sans-serif";
-  ctx.fillText("THE YEAR",100,580); ctx.fillText("IN CODE.",100,725);
-  ctx.font = "36px sans-serif"; ctx.fillStyle="#d0ec9a";
-  ctx.fillText("BUILD. BREAK. BEGIN AGAIN.",105,810);
-  ctx.fillStyle="#f4f5eb"; ctx.font="bold 56px sans-serif";
+  ctx.fillStyle="#f8f5ed"; ctx.fillRect(0,0,1080,1350);
+  ctx.strokeStyle="#252923"; ctx.lineWidth=3; ctx.strokeRect(65,65,950,1220);
+  ctx.fillStyle="#913a2e"; ctx.font="26px monospace";
+  ctx.fillText("REWIND / THE DEVELOPER TIME CAPSULE",105,140);
+  ctx.fillStyle="#354b3d"; ctx.fillRect(105,195,870,370);
+  ctx.strokeStyle="#e4e6da"; ctx.lineWidth=1; ctx.strokeRect(120,210,840,340);
+  ctx.fillStyle="#fff9ed"; ctx.font="250px Georgia"; ctx.fillText("2026",145,475);
+  ctx.fillStyle="#252923"; ctx.font="86px Georgia";
+  ctx.fillText("A year in code.",105,700);
+  ctx.fillStyle="#913a2e"; ctx.font="30px sans-serif";
+  ctx.fillText("BUILD. BREAK. BEGIN AGAIN.",105,770);
+  ctx.fillStyle="#252923"; ctx.font="bold 56px sans-serif";
   ctx.fillText(githubSnapshot.mergedPublic+" merged public PRs",105,920);
   ctx.font="31px sans-serif";ctx.fillText(githubSnapshot.external+" external · "+githubSnapshot.own+" owned",105,975);
-  ctx.fillStyle="#bfc8b3"; ctx.font="26px monospace";
+  ctx.fillStyle="#53594f";ctx.font="26px monospace";
   ctx.fillText("PRIVATE DRAFT / PUBLIC SOURCE SNAPSHOT",105,1140);
   ctx.fillText("AS OF "+githubSnapshot.asOf,105,1180);
   const a = document.createElement("a");
@@ -81,7 +79,7 @@ export default function Rewind() {
       <a href="#story" className="skip">Skip to story</a>
       <nav className="topbar wrap" aria-label="Main navigation">
         <a href="#top" className="wordmark"><span className="logo">▸▸</span> REWIND</a>
-        <div className="navlinks"><a href="#stats">Receipts</a><a href="#story">Timeline</a><a href="#museum">Museum</a><a href="#documentary">Documentary</a><a href="#capsule">Capsule</a></div>
+        <div className="navlinks"><a href="#stats">Receipts</a><a href="#story">Timeline</a><a href="#museum">Museum</a><a href="#replay">Replay</a><a href="#documentary">Documentary</a><a href="#capsule">Capsule</a></div>
         <span className="draft-indicator"><span className="pulse"/> PRIVATE DRAFT / 002</span>
       </nav>
       <section className="hero wrap" id="top">
@@ -95,10 +93,9 @@ export default function Rewind() {
           <div className="actions"><a className="button primary" href="#story">Enter the story <span>→</span></a><button className="button secondary" onClick={downloadCard}>Export draft card →</button></div>
         </div>
         <div className="visual" aria-hidden="true">
-          <div className="visual-grid"></div><div className="orb orbit1"></div><div className="orb orbit2"></div><div className="orb orbit3"></div><div className="planet"></div>
-          <div className="visual-caption"><span>ARCHIVE / 2026</span><span>00:00:26</span></div>
-          <div className="visual-year">20<span>26</span></div>
-          <div className="visual-bottom"><span>⏵&nbsp; REPLAY MODE</span><span>RECEIPT 001</span></div>
+          <div className="visual-caption"><span>THE YEARBOOK / VOL. 01</span><span>DEC 2026</span></div>
+          <div><span className="cover-type">A DEVELOPER’S PUBLIC RECORD</span><div className="visual-year">20<span>26</span></div></div>
+          <div className="visual-bottom"><span><strong>{githubSnapshot.mergedPublic}</strong> MERGED PUBLIC PRs</span><span className="cover-index">THREE CHAPTERS<br/>PUBLIC-SOURCE EDITION</span></div>
         </div>
       </section>
       <aside className="notice wrap" aria-label="Prototype data status"><span className="notice-label">EDITOR'S NOTE</span><p>Private review candidate with public-source research through Dec 30, 2026. Entrant approval is pending; no private correspondence, sensitive details, or unsupported rankings are included.</p></aside>

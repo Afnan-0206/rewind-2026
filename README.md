@@ -73,7 +73,10 @@ When the route returns `mode: "local"`, its optional `fallbackReason` is a bound
 The production-localhost HTTP route was tested on Windows against Gemini 3.5 Flash-Lite using an existing verified free-tier key, at executable commit [`c20cccd1afc8258f4d4f3557acadf9fcbea4fcd0`](https://github.com/Afnan-0206/rewind-2026/commit/c20cccd1afc8258f4d4f3557acadf9fcbea4fcd0). Both approved replay cases returned distinct, structured Gemini practice feedback with exact source citations and explicit before/after criteria. A provider HTTP failure returned the local fallback, and requests without consent returned local output. See [TEST-RESULTS.md](TEST-RESULTS.md). The service is off by default; no credentials or private identifiers were saved, and no public AI-enabled deployment or contest submission was made.
 
 ## Local demo screenshots
-These screenshots are authentic local-production browser captures. The landing layout is unchanged between the initial release and the replay quality revision. The replay captures show **local deterministic feedback**, not a live Gemini response:
+These archived screenshots are authentic local-production browser captures of the earlier dark design. The current source uses a redesigned light editorial yearbook; updated visuals are recorded separately. The replay captures show **local deterministic feedback**, not a live Gemini response:
 
 - [Desktop landing](docs/screenshots/rewind-desktop-hero.png) · [Mobile landing](docs/screenshots/rewind-mobile-hero.png)
 - [Desktop engineering replay](docs/screenshots/rewind-desktop-replay-local.png) · [Mobile engineering replay](docs/screenshots/rewind-mobile-replay-local.png)
+
+## Editorial redesign
+A warm ivory and ink design pairs serif headlines with a restrained rust accent, forest yearbook cover, paper archive tables, clear replay criteria, visible mobile navigation and a matched exported recap. Backend routes, source records, consent gates and private-draft disclosure remain unchanged.
