@@ -1,0 +1,6 @@
+6f88871 | Document candidate verification, attribution and approved publishing path | AI-assisted draft scaffold
+80ff44a | Expand candidate into three-act documentary and evidence museum | AI-assisted draft scaffold
+437e6bd | Add public-source evidence snapshot and consent-gated archive service | AI-assisted draft scaffold
+603d333 | Make browser smoke test portable | AI-assisted draft scaffold
+1c4d78f | Draft cinematic chapters, exhibits and local future capsule | AI-assisted draft scaffold
+84e3549 | Draft evidence model, privacy gates and entrant review plan | AI-assisted draft scaffold
